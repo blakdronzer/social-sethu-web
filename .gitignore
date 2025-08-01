@@ -1,0 +1,184 @@
+# Laravel
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/app/public/
+/storage/app/private/
+/storage/framework/cache/data/
+/storage/framework/sessions/
+/storage/framework/testing/
+/storage/framework/views/
+/storage/logs/
+.env
+.env.backup
+.env.production
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+.fleet
+.idea
+.vscode
+.vagrant
+.scribe
+./ProductSpec.md
+settings.local.json
+
+# Laravel Mix / Vite
+/public/build/
+/public/mix-manifest.json
+/public/js/
+/public/css/
+/public/fonts/
+/public/images/
+mix-manifest.json
+hot
+
+# Laravel Sail
+.env.sail
+docker-compose.override.yml
+
+# Laravel Telescope
+/public/vendor/telescope/
+
+# Laravel Horizon
+/public/vendor/horizon/
+
+# Laravel Nova
+/public/vendor/nova/
+
+# Laravel Dusk
+.env.dusk.local
+/tests/Browser/screenshots/
+/tests/Browser/console/
+
+# Laravel Livewire
+/public/livewire-tmp/
+
+# Laravel Debugbar
+/storage/debugbar/
+
+# Composer
+composer.phar
+auth.json
+
+# PHP
+*.log
+*.cache
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+desktop.ini
+
+# Linux
+*~
+.directory
+
+# IDE - PHPStorm
+.idea/
+*.iml
+*.iws
+*.ipr
+/out/
+.idea_modules/
+atlassian-ide-plugin.xml
+
+# IDE - VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# IDE - Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+.phpunit.cache
+.phpunit.result.cache
+/phpunit.xml
+/coverage/
+.php_cs.cache
+.php-cs-fixer.cache
+
+# Documentation
+/docs/_build/
+/docs/.doctrees/
+
+# Package managers
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Build artifacts
+/bootstrap/cache/*
+!/bootstrap/cache/.gitignore
+/public/vendor/
+*.map
+
+# User uploads (configured for S3 in production)
+/storage/app/uploads/
+/public/uploads/
+
+# Backup files
+*.bak
+*.backup
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# SSL Certificates (for local development)
+*.pem
+*.key
+*.crt
+*.csr
+
+# Environment specific
+.env.local
+.env.staging
+.env.testing
+
+# Laravel Swagger/OpenAPI
+/storage/api-docs/
+
+# Queue work
+/storage/failed-jobs/
+
+# SQLite database
+database/*.sqlite
+database/*.sqlite-journal
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Agent OS specific (optional - uncomment if you want to exclude)
+# /.agent-os/specs/
+# /.agent-os/tasks/
+
+# Qodo specific
+.qodo/
+
+# Other
+.phpstorm.meta.php
+_ide_helper.php
+_ide_helper_models.php
+.phpstorm.meta.php
